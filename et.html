@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cẩm Nang Du Lịch Toàn Cầu - Chi Tiết</title>
+    <style>
+        :root {
+            --primary-color: #003366;
+            --secondary-color: #d90429;
+            --bg-color: #f4f7f9;
+            --text-color: #2b2d42;
+            --accent-color: #007bff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(135deg, #001d3d, #003366);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .country-section {
+            background: white;
+            margin-bottom: 60px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .country-header {
+            padding: 40px;
+            background-color: #fff;
+            border-bottom: 4px solid var(--primary-color);
+        }
+
+        .country-header h2 {
+            color: var(--primary-color);
+            font-size: 2.2em;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .intro-text {
+            font-size: 1.1em;
+            text-align: justify;
+            margin-bottom: 25px;
+        }
+
+        /* Bảng số liệu hiện đại */
+        .stats-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .stats-table th, .stats-table td {
+            padding: 15px;
+            border: 1px solid #edf2f7;
+        }
+
+        .stats-table th {
+            background-color: #f8f9fa;
+            color: var(--primary-color);
+            width: 30%;
+            text-align: left;
+        }
+
+        /* Landmark Card */
+        .landmark-card {
+            padding: 40px;
+            border-top: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .landmark-image {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transition: transform 0.4s ease;
+        }
+
+        .landmark-image:hover {
+            transform: scale(1.02);
+        }
+
+        .landmark-info h3 {
+            color: var(--secondary-color);
+            font-size: 1.8em;
+            margin: 25px 0 15px;
+        }
+
+        .landmark-info p {
+            font-size: 1.1em;
+            color: #4a5568;
+            text-align: justify;
+        }
+
+        .highlight-box {
+            background: #eef6ff;
+            border-left: 5px solid var(--accent-color);
+            padding: 20px;
+            margin-top: 20px;
+            font-style: italic;
+            border-radius: 0 10px 10px 0;
+        }
+
+        footer {
+            background: #001d3d;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .landmark-image { height: 250px; }
+            header h1 { font-size: 1.8em; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HÀNH TRÌNH KHÁM PHÁ THẾ GIỚI</h1>
+    <p>Khám phá chiều sâu văn hóa và vẻ đẹp vĩnh cửu của các quốc gia</p>
+</header>
+
+<div class="container">
+
+    <section class="country-section">
+        <div class="country-header">
+            <h2>🇩🇪 ĐỨC - TRÁI TIM CÔNG NGHIỆP VÀ DI SẢN</h2>
+            <p class="intro-text">
+                Cộng hòa Liên bang Đức là nền kinh tế lớn nhất Châu Âu và là một cường quốc văn hóa có sức ảnh hưởng sâu rộng. 
+                Nằm ở trung tâm lục địa, Đức sở hữu cảnh quan đa dạng từ những bờ biển phía Bắc đến dãy núi Alps hùng vĩ ở phía Nam. 
+                Quốc gia này nổi tiếng với sự chính xác tuyệt đối trong kỹ thuật, là quê hương của các hãng xe hơi danh tiếng và những vĩ nhân triết học, âm nhạc cổ điển.
+            </p>
+            <table class="stats-table">
+                <tr><th>Thủ đô</th><td>Berlin</td></tr>
+                <tr><th>Dân số</th><td>~84 triệu người</td></tr>
+                <tr><th>Thế mạnh</th><td>Công nghệ ô tô, Máy móc, Bia, Triết học</td></tr>
+            </table>
+        </div>
+
+        <div class="landmark-card">
+            <img src="https://iecs.vn/wp-content/uploads/2021/03/Lau-dai-Neuschwanstein-6.jpg" class="landmark-image" alt="Neuschwanstein">
+            <div class="landmark-info">
+                <h3>Lâu đài Neuschwanstein - Kiệt tác cổ tích giữa đời thực</h3>
+                <p>Nằm trên một vách đá hiểm trở tại vùng Bavaria, Neuschwanstein là hình ảnh biểu trưng cho sự lãng mạn của nước Đức. Vua Ludwig II đã xây dựng nơi này như một sự tri ân tới nhà soạn nhạc Richard Wagner. Với tháp nhọn cao vút và nội thất xa hoa lấy cảm hứng từ các huyền thoại Trung Cổ, lâu đài đã trở thành nguồn cảm hứng bất tận cho biểu tượng của hãng Walt Disney.</p>
+                <div class="highlight-box">Mẹo du lịch: Hãy đi bộ lên cầu Marienbrücke để có góc chụp ảnh toàn cảnh lâu đài đẹp nhất.</div>
+            </div>
+        </div>
+
+        <div class="landmark-card">
+            <img src="https://images.trvl-media.com/place/6073475/9f33fca1-cadc-4e74-a220-f367b3aa02b5.jpg" class="landmark-image" alt="Nhà thờ Cologne">
+            <div class="landmark-info">
+                <h3>Nhà thờ Cologne (Kölner Dom) - Đỉnh cao kiến trúc Gothic</h3>
+                <p>Nhà thờ Cologne là di sản văn hóa thế giới được UNESCO công nhận và là một trong những nhà thờ lớn nhất Châu Âu. Công trình vĩ đại này mất hơn 600 năm để hoàn thành (từ năm 1248 đến 1880). Với hai tòa tháp đôi cao 157m vươn thẳng lên bầu trời, nhà thờ chứa đựng Hòm bia Tam Vua (Shrine of the Three Kings) bằng vàng ròng, thu hút hàng triệu tín đồ hành hương mỗi năm.</p>
+                <div class="highlight-box">Lưu ý: Bạn có thể thử thách bản thân bằng cách leo 533 bậc thang lên tháp phía Nam để ngắm toàn cảnh sông Rhine thơ mộng.</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="country-section">
+        <div class="country-header">
+            <h2>🇨🇭 THỤY SĨ - THIÊN ĐƯỜNG TRUNG LẬP</h2>
+            <p class="intro-text">
+                Thụy Sĩ là quốc gia của sự bình yên và chất lượng sống hàng đầu. Với vị thế chính trị trung lập, đây là nơi đặt trụ sở của nhiều tổ chức quốc tế. 
+                Thế giới biết đến Thụy Sĩ qua những đỉnh núi tuyết vĩnh cửu, dịch vụ ngân hàng bảo mật, các thương hiệu đồng hồ xa xỉ và nền sản xuất sô-cô-la thượng hạng.
+            </p>
+            <table class="stats-table">
+                <tr><th>Thủ đô</th><td>Bern</td></tr>
+                <tr><th>Tiền tệ</th><td>Franc Thụy Sĩ (CHF)</td></tr>
+                <tr><th>Đặc trưng</th><td>Dãy Alps, Ngân hàng, Đồng hồ, Phô mai</td></tr>
+            </table>
+        </div>
+
+        <div class="landmark-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Matterhorn_from_Domh%C3%BCtte_-_2.jpg" class="landmark-image" alt="Matterhorn">
+            <div class="landmark-info">
+                <h3>Đỉnh Matterhorn - Biểu tượng kiêu hãnh của dãy Alps</h3>
+                <p>Với độ cao 4.478 mét và hình dáng kim tự tháp bốn mặt độc đáo, Matterhorn là ngọn núi được chụp ảnh nhiều nhất thế giới. Nó đứng sừng sững trên thị trấn Zermatt, không chỉ là thách thức cho các nhà leo núi mà còn là biểu tượng tinh hoa xuất hiện trên bao bì sô-cô-la Toblerone nổi tiếng.</p>
+            </div>
+        </div>
+
+        <div class="landmark-card">
+            <img src="https://dulichminhanh.com.vn/wp-content/uploads/2022/05/du-lich-chau-au-lucerne-6.jpg" class="landmark-image" alt="Hồ Lucerne">
+            <div class="landmark-info">
+                <h3>Hồ Lucerne - Vẻ đẹp thanh tú miền trung Thụy Sĩ</h3>
+                <p>Bao quanh bởi các rặng núi tuyết hùng vĩ như Rigi và Pilatus, hồ Lucerne mang một vẻ đẹp tĩnh lặng như gương. Du khách có thể tản bộ trên cây cầu gỗ Chapel (Kapellbrücke) có từ thế kỷ 14 hoặc trải nghiệm du thuyền hơi nước cổ điển để ngắm nhìn toàn cảnh các thị trấn bên hồ.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="country-section">
+        <div class="country-header">
+            <h2>🇯🇵 NHẬT BẢN - SỰ HÀI HÒA GIỮA CỔ ĐIỂN VÀ HIỆN ĐẠI</h2>
+            <p class="intro-text">
+                "Xứ sở mặt trời mọc" là nơi mà robot công nghệ cao và những ngôi đền cổ nghìn năm cùng tồn tại. 
+                Người dân Nhật Bản luôn giữ vững triết lý sống tối giản, tinh thần kỷ luật Samurai và lòng hiếu khách tận tâm (Omotenashi). 
+                Từ văn hóa trà đạo, trang phục Kimono đến những bộ Anime đình đám, Nhật Bản có một sức hút văn hóa mãnh liệt với toàn thế giới.
+            </p>
+            <table class="stats-table">
+                <tr><th>Thủ đô</th><td>Tokyo</td></tr>
+                <tr><th>Dân số</th><td>~123 triệu người</td></tr>
+                <tr><th>Biểu tượng văn hóa</th><td>Hoa anh đào, Sushi, Anime, Võ đạo</td></tr>
+            </table>
+        </div>
+
+        <div class="landmark-card">
+            <img src="https://media.vietravel.com/images/Content/shutterstock_1120216298-nui-phu-si-mua-thu-1.jpg" class="landmark-image" alt="Núi Phú Sĩ">
+            <div class="landmark-info">
+                <h3>Núi Phú Sĩ - Linh hồn và niềm tự hào dân tộc</h3>
+                <p>Là ngọn núi cao nhất Nhật Bản, Phú Sĩ là một ngọn núi lửa đang ngủ yên với hình dáng chóp nón đối xứng hoàn hảo. Đỉnh núi luôn phủ tuyết trắng xóa đã trở thành nguồn cảm hứng cho vô số tác phẩm nghệ thuật Hokusai và thơ ca. Đối với người Nhật, đây là ngọn núi thiêng mang lại sự bình an và may mắn.</p>
+            </div>
+        </div>
+
+        <div class="landmark-card">
+            <img src="https://mia.vn/media/uploads/blog-du-lich/giao-lo-shibuya-12-1729755675.jpg" class="landmark-image" alt="Shibuya">
+            <div class="landmark-info">
+                <h3>Giao lộ Shibuya - Trái tim không ngủ của Tokyo</h3>
+                <p>Shibuya Crossing là minh chứng cho sự nhộn nhịp khủng khiếp của Tokyo. Mỗi khi đèn tín hiệu chuyển xanh, hàng ngàn người từ mọi hướng đồng loạt băng qua đường trong một sự trật tự kỳ lạ. Xung quanh là những màn hình LED khổng lồ rực rỡ, tạo nên một không gian đậm chất điện ảnh viễn tưởng.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="country-section">
+        <div class="country-header">
+            <h2>🇻🇳 VIỆT NAM - VẺ ĐẸP BẤT TẬN VÀ NỀN VĂN HIẾN LÂU ĐỜI</h2>
+            <p class="intro-text">
+                Việt Nam, dải đất hình chữ S bên bờ Biển Đông, là sự hòa quyện tuyệt vời của những di sản thiên nhiên thế giới, những thành phố năng động và lòng hiếu khách nồng hậu. 
+                Với lịch sử hàng ngàn năm văn hiến, Việt Nam không chỉ là một điểm đến du lịch với cảnh sắc hữu tình mà còn là một nền kinh tế đang vươn mình mạnh mẽ, dẫn đầu về xuất khẩu nông sản và linh kiện điện tử.
+            </p>
+            <table class="stats-table">
+                <tr><th>Thủ đô</th><td>Hà Nội</td></tr>
+                <tr><th>Dân số</th><td>~100 triệu người</td></tr>
+                <tr><th>Di sản nổi bật</th><td>Vịnh Hạ Long, Phố cổ Hội An, Cố đô Huế</td></tr>
+            </table>
+        </div>
+
+        <div class="landmark-card">
+            <img src="https://bcp.cdnchinhphu.vn/344443456812359680/2023/3/9/halong-16783543829461323593123.jpg" class="landmark-image" alt="Hạ Long">
+            <div class="landmark-info">
+                <h3>Vịnh Hạ Long - Kỳ quan đá vôi nghìn năm</h3>
+                <p>Được UNESCO công nhận là Di sản Thiên nhiên Thế giới, Vịnh Hạ Long sở hữu hệ thống hàng ngàn đảo đá vôi kỳ vĩ và các hang động lộng lẫy. Trải nghiệm lênh đênh trên du thuyền giữa làn nước xanh ngọc, ngắm nhìn hòn Trống Mái hay khám phá hang Sửng Sốt là những kỷ niệm khó quên với mọi du khách quốc tế.</p>
+                <div class="highlight-box">Điểm nhấn: Hạ Long vừa được vinh danh là một trong những điểm đến ngắm hoàng hôn đẹp nhất Châu Á.</div>
+            </div>
+        </div>
+
+        <div class="landmark-card">
+            <img src="https://vietnam.travel/sites/default/files/inline-images/292-Qu%E1%BA%A3ng%20Nam-tmluong50%40gmail.com-thuyen%20hoa.jpg" class="landmark-image" alt="Hội An">
+            <div class="landmark-info">
+                <h3>Phố cổ Hội An - Nơi thời gian ngừng lại</h3>
+                <p>Hội An là một thương cảng cổ được bảo tồn gần như nguyên vẹn. Những con phố nhỏ hẹp với những ngôi nhà tường vàng rêu phong, những chiếc đèn lồng thủ công rực rỡ tạo nên một không gian hoài niệm sâu lắng. Ẩm thực Hội An với Cao Lầu, cơm gà và bánh mì cũng là một điểm cộng tuyệt vời thu hút thực khách.</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
